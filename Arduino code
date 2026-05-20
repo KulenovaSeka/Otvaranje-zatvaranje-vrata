@@ -15,8 +15,8 @@
 #include <BlynkSimpleEsp32.h>
 #include "esp_system.h"
 
-char ssid[] = "Horvat";
-char pass[] = "KulenovaSeka321";
+char ssid[] = "";
+char pass[] = "";
 
 unsigned long previousMillis = 0;
 const long interval = 30000;  // Check every 30 seconds
